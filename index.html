@@ -272,19 +272,83 @@ h2{font-size:clamp(24px,3.4vw,38px);line-height:1.2}
 }
 @media (hover:none){.c:hover{box-shadow:none;border-color:var(--bd)}}
 @media (max-height:500px) and (orientation:landscape){.stage{min-height:auto}.hero{padding-top:96px}}
+
+/* === Cek sampah === */
+#fkota{flex:0 1 280px}
+#fcat button{min-height:44px;font-weight:600;font-size:15px}
+#fcat button[aria-pressed="true"]{background:var(--ac);color:var(--ink);border-color:var(--ac)}
+.rc{max-width:820px}
+.rc h3{font-size:22px}
+.rc h4{margin:16px 0 4px;font-size:15px;color:var(--lime)}
+.rc ul{margin:0;padding-left:20px;color:var(--mut);font-size:15px}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.go .btn{display:inline-flex;align-items:center;justify-content:center}
+@media (max-width:600px){.go .btn{width:100%}#fkota{flex:1 1 100%}}
+
+/* === Animasi: huruf, kartu melayang, carousel === */
+.lt{position:relative;width:100%;max-width:460px;height:440px;justify-self:center;perspective:800px}
+.lt b{position:absolute;left:50%;top:50%;width:1em;margin:-.6em 0 0 -.5em;text-align:center;font:900 clamp(46px,12vw,68px)/1.2 system-ui,sans-serif;will-change:transform;text-shadow:0 6px 18px rgba(0,0,0,.45)}
+.globe{position:absolute;left:50%;top:50%;z-index:50;width:44%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:clamp(70px,18vw,110px);color:var(--ink);background:radial-gradient(circle at 35% 30%,#bef264,#0f9e91);box-shadow:0 0 70px rgba(45,212,191,.45)}
+@media (max-width:820px){.lt{order:-1;height:340px}}
+.fly{position:relative;height:620px;overflow:hidden;border-radius:24px;border:1px solid var(--bd);background:radial-gradient(circle at 50% 50%,#14404a,#0b1f2a 70%)}
+.mulai{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;pointer-events:none}
+.mulai b{font-size:clamp(26px,6vw,44px)}.mulai span{color:var(--mut)}
+.fk{position:absolute;left:50%;top:50%;width:170px;height:200px;margin:-100px 0 0 -85px;padding:18px;text-align:left;border-radius:18px;border:1px solid var(--bd);background:linear-gradient(160deg,#12303f,#17555a);color:var(--tx);font:700 17px/1.35 system-ui,sans-serif;cursor:pointer;box-shadow:0 14px 34px rgba(0,0,0,.4);will-change:transform,opacity}
+.fk small{display:block;margin-bottom:10px;color:var(--lime);font-size:13px}
+#jeda{position:absolute;right:14px;bottom:14px;z-index:200;min-height:44px;padding:0 22px;border-radius:99px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:600 15px system-ui,sans-serif;cursor:pointer}
+#tek{overflow:hidden}
+.car{position:relative;height:470px;perspective:1100px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.ringc{position:absolute;left:50%;top:10px;width:230px;height:300px;margin-left:-115px;transform-style:preserve-3d}
+.ringc .c{position:absolute;inset:0;overflow:hidden;backface-visibility:visible;transition:none}
+.floor{position:absolute;left:50%;bottom:50px;width:min(92%,520px);height:130px;margin-left:calc(min(92%,520px)/-2)}
+.floor i{position:absolute;inset:0;border-radius:50%;border:2px solid var(--ac);box-shadow:0 0 28px rgba(45,212,191,.55),inset 0 0 20px rgba(45,212,191,.25)}
+.floor i:nth-child(2){inset:14px 12%;border:1.5px dashed var(--mut);box-shadow:none}
+.floor i:nth-child(3){inset:34px 28%;border-color:var(--lime);box-shadow:0 0 22px rgba(190,242,100,.5)}
+.hint{margin:0;text-align:center;color:var(--mut);font-size:14px}
+
+/* === Penjelasan 5R === */
+.r5 .c,#ringc .c,#aksi .c{cursor:pointer}
+#ringc .c{padding:18px}#ringc .more{position:absolute;left:18px;bottom:14px;margin:0}#ringc .ic{margin-bottom:8px}#ringc .c p{font-size:14px;line-height:1.5}
+.r5 .c:focus-visible,#ringc .c:focus-visible,#aksi .c:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+.r5 .c:active{border-color:var(--ac)}
+.more{display:block;margin-top:14px;color:var(--lime);font-size:14px;font-weight:600}
+#info{width:min(560px,calc(100% - 28px));max-height:85vh;padding:0;overflow:auto;overscroll-behavior:contain;border:1px solid var(--ac);border-radius:20px;background:var(--card);color:var(--tx)}
+#info::backdrop{background:rgba(4,12,18,.75)}
+#info .in{position:relative;padding:24px}
+#info h3{margin:4px 0 10px;font-size:28px}
+#info h4{margin:18px 0 6px;color:var(--lime)}
+#info p,#info ul{margin:0;color:var(--mut)}
+#info ul{padding-left:20px}
+.ix{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font-size:18px;cursor:pointer}
 </style>
 </head>
 <body>
-<nav><div class="w"><b><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><path d='M20 11a8 8 0 0 0-14-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14 4l2-2M20 20v-5h-5'/></svg> Putar Ulang</b><div id="menu"><div class="links" id="links"><a href="#masalah">Masalah</a><a href="#daur">Daur Ulang</a><a href="#tek">Teknologi</a><a href="#aksi">Aksi</a><a href="#tantangan">Tantangan</a><a href="#game">Game</a><a href="#sumber">Sumber</a></div><a class="ncta" href="#cari">Cari barang</a><button id="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="links">☰</button></div></div></nav>
+<nav><div class="w"><b><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><path d='M20 11a8 8 0 0 0-14-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14 4l2-2M20 20v-5h-5'/></svg> Putar Ulang</b><div id="menu"><div class="links" id="links"><a href="#masalah">Masalah</a><a href="#daur">Daur Ulang</a><a href="#tek">Teknologi</a><a href="#aksi">Aksi</a><a href="#tantangan">Tantangan</a><a href="#game">Game</a><a href="#sumber">Sumber</a></div><a class="ncta" href="#cari">Cek sampah</a><button id="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="links">☰</button></div></div></nav>
 
 <header class="hero"><div class="blob" style="width:320px;height:320px;top:-80px;right:-60px"></div><div class="blob" style="width:220px;height:220px;bottom:-60px;left:-40px;background:#bef264"></div><div class="w hg">
 <div class="hc"><span class="eyebrow"><i></i> Edukasi daur ulang &amp; teknologi</span>
 <h1>Sampah bukan akhir.<br><span>Ia bahan baku berikutnya.</span></h1>
 <p>Bagaimana daur ulang dan teknologi bisa membantu kita mengurangi sampah, menghemat sumber daya, dan menjaga bumi tetap layak huni.</p>
-<div class="acts"><a class="btn" href="#daur">Mulai belajar</a><a class="btn ghost" href="#proses">Lihat perjalanan sampah</a></div>
+<div class="acts"><a class="btn" href="#cari">Cek sampahmu</a><a class="btn ghost" href="#proses">Lihat perjalanan sampah</a></div>
 <ul class="chips"><li><b>5</b>jenis sampah</li><li><b>5R</b>prinsip</li><li><b>6</b>teknologi</li></ul></div>
-<div class="hv" aria-hidden="true"><div class="ring r1"><span><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><path d='M10 2h4M10 2v4l-2 3v12a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V9l-2-3V2M8 13h8'/></svg></span><span><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><path d='M6 6h12l-1.5 15h-9zM5 6h14M13 6l2-4'/></svg></span><span><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><path d='M21 8 12 3 3 8v8l9 5 9-5zM3 8l9 5 9-5M12 13v8'/></svg></span></div><div class="ring r2"><span><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><path d='M12 21v-9M12 12c0-4-3-6-7-6 0 4 3 6 7 6zM12 14c0-3 2-5 6-5 0 3-2 5-6 5z'/></svg></span><span><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><path d='M21 8 12 3 3 8v8l9 5 9-5zM3 8l9 5 9-5M12 13v8'/></svg></span><span><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><path d='M10 2h4M10 2v4l-2 3v12a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V9l-2-3V2M8 13h8'/></svg></span></div><div class="orb2"><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><path d='M20 11a8 8 0 0 0-14-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14 4l2-2M20 20v-5h-5'/></svg></div><div class="fc f1"><b>±33,8 juta ton</b>sampah Indonesia 2024 (data parsial)</div><div class="fc f2"><b>Pilah dulu</b>langkah daur ulang terpenting</div></div>
+<div class="lt" id="lt" role="img" aria-label="Daur ulang"><div class="globe"><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><path d='M20 11a8 8 0 0 0-14-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14 4l2-2M20 20v-5h-5'/></svg></div></div>
 </div></header>
+
+<section id="cari"><div class="w">
+<h2>Sampahmu mau dikemanain?</h2>
+<p class="sub">Pilih jenis atau ketik nama sampahnya. Kamu akan tahu bisa jadi apa, bisa dijual atau disalurkan ke mana, dan langsung diarahkan.</p>
+<div class="fnd"><input id="fq" type="search" placeholder="Contoh: botol plastik, kardus, minyak jelantah" autocomplete="off" aria-label="Jenis atau nama sampah"><input id="fkota" type="text" placeholder="Kota atau kecamatan (opsional)" autocomplete="address-level2" aria-label="Kota atau kecamatan"></div>
+<div class="ex" id="fcat" aria-label="Pilih jenis"></div>
+<div class="ex" id="fex" aria-label="Contoh barang"></div>
+<div class="res" id="fres" aria-live="polite"></div>
+<p class="note">Harga dan aturan tiap tempat berbeda. Tanyakan dulu sebelum mengantar.</p>
+</div></section>
+
+<section id="melayang"><div class="w">
+<h2>Pilih sampahmu</h2>
+<p class="sub">Ketuk kartu yang lewat untuk melihat bisa jadi apa dan dibawa ke mana.</p>
+<div class="fly" id="fly"><div class="mulai"><b>Mulai dari mana?</b><span>Pilih sampah yang kamu punya.</span></div><button type="button" id="jeda" aria-pressed="false">Jeda</button></div>
+</div></section>
 
 <section id="masalah"><div class="w">
 <h2>Masalahnya nyata</h2>
@@ -316,19 +380,12 @@ h2{font-size:clamp(24px,3.4vw,38px);line-height:1.2}
 <div class="panel" id="panel"></div>
 </div></section>
 
-<section id="cari"><div class="w">
-<h2>Bingung barang ini masuk mana?</h2>
-<p class="sub">Ketik nama barangnya, langsung tahu cara membuangnya.</p>
-<div class="fnd"><input id="fq" type="search" placeholder="Contoh: baterai, kardus pizza, galon" autocomplete="off" aria-label="Cari nama barang"></div>
-<div class="ex" id="fex"></div>
-<div class="res" id="fres" aria-live="polite"></div>
-<p class="note">Aturan tiap daerah bisa berbeda. Tanyakan ke bank sampah atau petugas kebersihan setempat.</p>
-</div></section>
+
 
 <section><div class="w">
 <h2>Prinsip 5R</h2>
-<p class="sub">Daur ulang hanyalah satu bagian; urutan prioritasnya penting.</p>
-<div class="g">
+<p class="sub">Daur ulang hanyalah satu bagian; urutan prioritasnya penting. Ketuk kartu untuk penjelasan lengkap.</p>
+<div class="g r5">
 <div class="c"><div class="ic"><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='12' r='9'/><path d='m5.6 5.6 12.8 12.8'/></svg></div><h3>Refuse</h3><p>Tolak yang tidak perlu: sedotan, kantong plastik sekali pakai.</p></div>
 <div class="c"><div class="ic"><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><path d='m3 7 6 6 4-4 8 8M21 11v6h-6'/></svg></div><h3>Reduce</h3><p>Kurangi konsumsi dan kemasan berlebih.</p></div>
 <div class="c"><div class="ic"><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><path d='m17 2 4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 0 1-3 3H3'/></svg></div><h3>Reuse</h3><p>Pakai ulang botol, tas, dan wadah.</p></div>
@@ -339,14 +396,14 @@ h2{font-size:clamp(24px,3.4vw,38px);line-height:1.2}
 <section id="tek"><div class="w">
 <div class="thead"><div><h2>Teknologi yang mengubah permainan</h2>
 <p class="sub">Inovasi yang membuat daur ulang lebih cepat, akurat, dan terjangkau.</p></div><div id="lot" aria-hidden="true"></div></div>
-<div class="g">
+<div class="car" id="car"><div class="floor" aria-hidden="true"><i></i><i></i><i></i></div><div class="ringc" id="ringc">
 <div class="c"><div class="ic"><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><rect x='4' y='8' width='16' height='12' rx='3'/><circle cx='12' cy='3.5' r='1'/><path d='M12 8V4.5M9 14h.01M15 14h.01M2 13v3M22 13v3'/></svg></div><h3>Pemilah AI &amp; robot</h3><p>Kamera dan kecerdasan buatan mengenali jenis material di ban berjalan, lalu robot memilahnya dengan cepat.</p></div>
 <div class="c"><div class="ic"><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><path d='M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3M7.5 15h9'/></svg></div><h3>Daur ulang kimia</h3><p>Plastik dipecah kembali ke molekul dasarnya sehingga bisa dibuat ulang menjadi plastik berkualitas baik.</p></div>
 <div class="c"><div class="ic"><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><rect x='7' y='2' width='10' height='20' rx='2'/><path d='M11 18h2'/></svg></div><h3>Aplikasi bank sampah</h3><p>Aplikasi menghubungkan warga dengan pengepul, mencatat setoran, dan memberi insentif.</p></div>
 <div class="c"><div class="ic"><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><rect x='2' y='7' width='17' height='10' rx='2'/><path d='M22 11v2M7 11v2M11 11v2'/></svg></div><h3>Daur ulang baterai</h3><p>Lithium, kobalt, dan nikel dari baterai bekas diambil kembali untuk baterai baru.</p></div>
 <div class="c"><div class="ic"><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><path d='M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0'/><circle cx='12' cy='19.5' r='.8'/></svg></div><h3>IoT &amp; tempat sampah pintar</h3><p>Sensor memberi tahu saat tempat sampah penuh sehingga rute pengangkutan lebih efisien.</p></div>
 <div class="c"><div class="ic"><svg class='i' viewBox='0 0 24 24' aria-hidden='true'><path d='M11 20A7 7 0 0 1 4 13C4 7 10 4 20 4c0 10-3 16-9 16zM4 21c3-5 6-8 10-10'/></svg></div><h3>Material baru</h3><p>Bioplastik dan kemasan dari jamur atau rumput laut menggantikan plastik sekali pakai.</p></div>
-</div></div></section>
+</div></div><p class="hint">Geser untuk memutar, ketuk kartu untuk penjelasan</p></div></section>
 
 <section><div class="w">
 <h2>Uji pemilahanmu</h2>
@@ -1907,18 +1964,52 @@ var I=[
 {k:["baju","pakaian","kain","sepatu"],n:"Pakaian dan sepatu",j:"Pakai ulang",ok:1,t:["Donasikan jika masih layak","Kain perca bisa jadi lap"]},
 {k:["obat"],n:"Obat kedaluwarsa",j:"Limbah berbahaya (B3)",ok:0,t:["Jangan dibuang ke toilet","Tanyakan apotek atau puskesmas tentang penampungan obat bekas"]}
 ];
+var X={"Botol plastik": ["jual", ["Serat poliester untuk baju dan tas", "Isian bantal dan boneka", "Botol atau wadah baru", "Pot tanaman buatan sendiri"], "Bisa dijual per kilo. Yang bersih dan sudah dipilah biasanya lebih dihargai.", [["Bank sampah", "bank sampah"], ["Pengepul rongsok", "pengepul barang bekas"]]], "Galon": ["jual", ["Dipakai ulang lewat depot isi ulang", "Cacahan plastik untuk produk baru", "Pot tanaman atau tempat sampah"], "Galon bermerek bisa dikembalikan atau ditukar di toko. Yang rusak bisa dijual ke pengepul.", [["Depot isi ulang", "depot air isi ulang"], ["Pengepul rongsok", "pengepul barang bekas"]]], "Kantong plastik": ["salur", ["Kerajinan anyaman", "Ecobrick", "Campuran aspal plastik di proyek tertentu"], "Nilai jualnya kecil dan tidak semua tempat menerima. Tanyakan dulu.", [["Bank sampah", "bank sampah"], ["TPS3R", "TPS3R"]]], "Sedotan plastik": ["salur", ["Kerajinan tangan", "Isian ecobrick"], "Umumnya tidak laku dijual. Pakai untuk ecobrick atau kerajinan.", [["Komunitas ecobrick", "komunitas ecobrick"], ["TPS3R", "TPS3R"]]], "Styrofoam": ["residu", ["Isian kerajinan atau pot ringan (pakai ulang)"], "Jarang ada yang membeli. Pakai ulang, atau buang sebagai residu.", [["TPS3R", "TPS3R"]]], "Kardus": ["jual", ["Kardus dan kertas daur ulang", "Rak atau kotak penyimpanan", "Mainan anak"], "Bisa dijual per kilo selama kering.", [["Bank sampah", "bank sampah"], ["Pengepul rongsok", "pengepul barang bekas"]]], "Kertas, koran, buku": ["jual", ["Kertas daur ulang", "Karton kemasan telur", "Kerajinan bubur kertas"], "Bisa dijual per kilo. Buku yang masih bagus bisa didonasikan.", [["Bank sampah", "bank sampah"], ["Pengepul rongsok", "pengepul barang bekas"], ["Taman bacaan", "taman bacaan masyarakat"]]], "Kardus atau kertas berminyak": ["residu", ["Bagian bersih: kertas daur ulang", "Potongan polos tanpa lapisan plastik: bahan cokelat kompos"], "Bagian berminyak tidak laku dijual.", [["TPS3R", "TPS3R"]]], "Tisu bekas": ["residu", [], "Tidak bisa dijual atau disalurkan.", [["TPS terdekat", "tempat pembuangan sampah sementara"]]], "Kaleng": ["jual", ["Kaleng aluminium baru", "Suku cadang dan bahan bangunan logam", "Tempat pensil atau pot"], "Bisa dijual per kilo. Pisahkan aluminium dan besi.", [["Bank sampah", "bank sampah"], ["Pengepul rongsok", "pengepul barang bekas"]]], "Kaca": ["jual", ["Botol dan toples baru", "Campuran bahan bangunan", "Vas atau wadah bumbu"], "Botol utuh kadang dibeli pengepul. Tidak semua tempat menerima pecahan.", [["Bank sampah", "bank sampah"], ["Pengepul rongsok", "pengepul barang bekas"]]], "Sisa makanan dan daun": ["salur", ["Pupuk kompos", "Pakan maggot BSF", "Eco-enzyme dari kulit buah dan sayur segar"], "Salurkan ke pembudidaya maggot atau rumah kompos. Kompos jadi bisa dijual.", [["Budidaya maggot", "budidaya maggot BSF"], ["Rumah kompos", "rumah kompos"], ["TPS3R", "TPS3R"]]], "Baterai, HP, kabel": ["salur", ["Logam seperti tembaga dan emas diambil kembali", "Bahan baterai baru", "Suku cadang servis"], "HP yang masih bisa diperbaiki dapat dijual ke konter. Baterai bekas serahkan ke drop point resmi.", [["Drop point e-waste", "drop point e-waste"], ["Konter servis HP", "servis dan jual beli HP bekas"]]], "Lampu bekas": ["b3", [], "Jangan dijual ke rongsok. Serahkan ke penampungan limbah B3.", [["Dinas Lingkungan Hidup", "dinas lingkungan hidup"]]], "Minyak jelantah": ["jual", ["Biodiesel", "Sabun cuci (bukan untuk badan, jika buatan rumahan)", "Lilin"], "Bisa dijual ke pengepul jelantah. Jangan dipakai lagi untuk memasak.", [["Pengepul jelantah", "pengepul minyak jelantah"], ["Bank sampah", "bank sampah"]]], "Popok dan pembalut": ["residu", [], "Tidak bisa dijual atau disalurkan.", [["TPS terdekat", "tempat pembuangan sampah sementara"]]], "Masker bekas": ["residu", [], "Tidak bisa dijual atau disalurkan.", [["TPS terdekat", "tempat pembuangan sampah sementara"]]], "Pakaian dan sepatu": ["jual", ["Dipakai orang lain", "Kain lap dan keset", "Tas atau kerajinan perca"], "Yang layak pakai bisa dijual preloved atau didonasikan.", [["Tempat donasi pakaian", "donasi pakaian bekas"], ["Toko barang bekas", "toko pakaian bekas"]]], "Obat kedaluwarsa": ["b3", [], "Jangan dijual atau diberikan ke orang lain.", [["Apotek", "apotek"], ["Puskesmas", "puskesmas"]]]};
 var q=document.getElementById("fq"),r=document.getElementById("fres"),ex=document.getElementById("fex");
 function esc(x){return String(x).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-function card(d){return '<div class="c"><span class="tag'+(d.ok?'':' no')+'">'+esc(d.j)+'</span><h3>'+esc(d.n)+'</h3><ul style="margin:6px 0 0;padding-left:20px;color:var(--mut);font-size:15px">'+d.t.map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ul></div>'}
+var ST={jual:"Bisa dijual",salur:"Bisa disalurkan",residu:"Residu",b3:"Berbahaya (B3)"};
+var kota=document.getElementById("fkota"),cat=document.getElementById("fcat");
+try{kota.value=localStorage.getItem("pu_kota")||""}catch(e){}
+function peta(k){var c=kota.value.trim();return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(k+(c?" di "+c:" terdekat"))}
+function wa(n){var c=kota.value.trim();return "https://wa.me/?text="+encodeURIComponent("Halo, saya punya sampah "+n.toLowerCase()+(c?" di "+c:"")+". Apakah diterima? Kalau dibeli, berapa harganya dan bagaimana cara setornya?")}
+function li(a){return a.map(function(x){return"<li>"+esc(x)+"</li>"}).join("")}
+function card(d){
+ var x=X[d.n],st=x[0],bad=st==="residu"||st==="b3";
+ var h='<article class="c rc"><span class="tag'+(bad?' no':'')+'">'+ST[st]+'</span> <span class="tag">'+esc(d.j)+'</span><h3>'+esc(d.n)+'</h3>';
+ h+='<h4>1. Siapkan dulu</h4><ul>'+li(d.t)+'</ul>';
+ h+='<h4>2. Bisa jadi apa?</h4>'+(x[1].length?'<ul>'+li(x[1])+'</ul>':'<p>Tidak untuk didaur ulang di rumah.</p>');
+ h+='<h4>3. Dijual atau disalurkan ke mana?</h4><p>'+esc(x[2])+'</p><div class="go">';
+ h+=x[3].map(function(p){return'<a class="btn sm" target="_blank" rel="noopener" href="'+esc(peta(p[1]))+'">'+esc(p[0])+' ↗</a>'}).join("");
+ if(st==="jual"||st==="salur")h+='<a class="btn sm ghost" target="_blank" rel="noopener" href="'+esc(wa(d.n))+'">Tulis pesan WhatsApp ↗</a>';
+ return h+'</div></article>';
+}
+var rt;
+function paint(h){r.innerHTML=h;clearTimeout(rt);rt=setTimeout(function(){if(window.ScrollTrigger)ScrollTrigger.refresh();if(window.__lenis)window.__lenis.resize()},250)}
+function pilih(list){
+ if(list.length===1){paint(card(list[0]));return}
+ paint('<p class="sub" style="margin:0 0 10px">Yang mana sampahmu?</p><div class="ex">'+list.map(function(d){return'<button type="button" data-n="'+esc(d.n)+'">'+esc(d.n)+'</button>'}).join("")+'</div>');
+}
 function find(v){
  v=v.trim().toLowerCase();
- if(!v){r.innerHTML="";return}
- var m=I.filter(function(d){return d.k.some(function(k){return k.indexOf(v)>-1||v.indexOf(k)>-1})}).slice(0,4);
- r.innerHTML=m.length?m.map(card).join(""):'<div class="c"><h3>Belum ada di daftar</h3><p>Coba kata lain, misalnya “botol”, “kardus”, atau “baterai”. Jika ragu, pisahkan dulu dan tanyakan ke bank sampah terdekat.</p></div>';
+ if(v.length<2){paint("");return}
+ var m=I.map(function(d){var p=0;d.k.concat(d.n.toLowerCase()).forEach(function(k){
+   if(k===v)p=Math.max(p,1000);
+   else if((" "+v+" ").indexOf(" "+k+" ")>-1)p=Math.max(p,100+k.length);
+   else if(k.indexOf(v)===0||(" "+k).indexOf(" "+v)>-1)p=Math.max(p,10)});return{d:d,p:p}})
+  .filter(function(o){return o.p}).sort(function(a,b){return b.p-a.p});
+ if(v.indexOf("pizza")>-1||v.indexOf("minyak")>-1&&v.indexOf("kardus")>-1)m=m.filter(function(o){return o.d.n==="Kardus atau kertas berminyak"});
+ if(!m.length){paint('<div class="c"><h3>Belum ada di daftar</h3><p>Coba kata lain atau pilih jenisnya di atas. Jika ragu, tanyakan ke bank sampah terdekat.</p><div class="go"><a class="btn sm" target="_blank" rel="noopener" href="'+esc(peta("bank sampah"))+'">Cari bank sampah ↗</a></div></div>');return}
+ if(m[0].p>=100)paint(card(m[0].d));else pilih(m.map(function(o){return o.d}));
 }
+var cur=null;
+r.addEventListener("click",function(e){var n=e.target.getAttribute&&e.target.getAttribute("data-n");if(n){var d=I.filter(function(x){return x.n===n})[0];cur=function(){paint(card(d))};cur()}});
+function chip(box,t,fn){var b=document.createElement("button");b.type="button";b.textContent=t;b.onclick=function(){[].forEach.call(document.querySelectorAll("#fcat button"),function(x){x.setAttribute("aria-pressed",x===b)});cur=fn;fn()};box.appendChild(b)}
 if(q){
- ["Botol plastik","Kardus pizza","Baterai","Minyak jelantah","Kulit buah","Tisu"].forEach(function(t){var b=document.createElement("button");b.type="button";b.textContent=t;b.onclick=function(){q.value=t;find(t)};ex.appendChild(b)});
- q.addEventListener("input",function(){find(q.value)});
+ [["Plastik",["Botol plastik","Galon","Kantong plastik","Sedotan plastik","Styrofoam"]],["Kertas",["Kardus","Kertas, koran, buku","Kardus atau kertas berminyak","Tisu bekas"]],["Kaca & logam",["Kaca","Kaleng"]],["Organik",["Sisa makanan dan daun"]],["E-waste",["Baterai, HP, kabel"]],["Lainnya",["Minyak jelantah","Pakaian dan sepatu","Lampu bekas","Obat kedaluwarsa","Popok dan pembalut","Masker bekas"]]].forEach(function(g){
+  chip(cat,g[0],function(){q.value="";pilih(I.filter(function(d){return g[1].indexOf(d.n)>-1}))})});
+ ["Botol plastik","Kardus","Minyak jelantah","Baterai"].forEach(function(t){chip(ex,t,function(){q.value=t;find(t)})});
+ q.addEventListener("input",function(){[].forEach.call(cat.children,function(x){x.setAttribute("aria-pressed","false")});cur=function(){find(q.value)};cur()});
+ kota.addEventListener("input",function(){try{localStorage.setItem("pu_kota",kota.value)}catch(e){}if(cur)cur()});
 }
 
 var T=["Siapkan dua wadah di rumah: organik dan anorganik","Bawa botol minum atau tas belanja sendiri","Tolak satu barang sekali pakai (sedotan atau kantong plastik)","Bilas dan kumpulkan plastik serta kaleng","Pisahkan baterai dan kabel bekas untuk e-waste","Pisahkan sisa makanan untuk kompos","Setor hasil pilahanmu ke bank sampah"];
@@ -1993,6 +2084,97 @@ start.onclick=function(){
  score=0;left=45;$("gsc").textContent=0;$("gtm").textContent=45;msg.textContent="";start.hidden=true;lock(false);next();
  timer=setInterval(function(){left--;$("gtm").textContent=left;if(left<=0)stop()},1000);
 };
+})();
+</script>
+<script>
+(function(){
+var RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function loop(el,fn){var on=true,last=0;if("IntersectionObserver" in window)new IntersectionObserver(function(e){on=e[0].isIntersecting}).observe(el);
+ (function f(t){var dt=Math.min(.05,(t-last)/1000||0);last=t;if(on)fn(dt);requestAnimationFrame(f)})(0)}
+
+/* Huruf DAUR ULANG berputar mengelilingi bumi */
+var lt=document.getElementById("lt");
+if(lt){
+ var C=["#eaf7f8","#2dd4bf","#bef264"],L="DAURULANG".split("").map(function(h,i){var b=document.createElement("b");b.textContent=h;b.setAttribute("aria-hidden","true");b.style.color=C[i<4?1:2];lt.appendChild(b);return b});
+ var T=0,intro=RM?1:0;
+ var draw=function(dt){
+  if(!RM){T+=dt*.55;intro=Math.min(1,intro+dt*.6)}
+  var w=lt.clientWidth,h=lt.clientHeight,e=1-Math.pow(1-intro,3),sy=window.scrollY*.004;
+  L.forEach(function(b,i){
+   var a=T+sy-i*.68+(i>3?-.35:0),z=Math.cos(a),x=Math.sin(a)*w*.38,y=(i/8-.5)*h*.72+z*22;
+   var sc=.8+(z+1)*.2,far=(1-e)*(i%2?1:-1);
+   b.style.transform="translate("+(x+far*w)+"px,"+(y+far*120)+"px) scale("+sc+") rotate("+(Math.sin(a)*18+far*180)+"deg)";
+   b.style.zIndex=z>0?60+Math.round(z*10):10;b.style.opacity=e*(.6+(z+1)*.2);
+  });
+ };
+ draw(0);loop(lt,draw);
+}
+
+/* Kartu sampah melayang mendekat */
+var fly=document.getElementById("fly"),jd=document.getElementById("jeda");
+if(fly){
+ var S=[["Botol plastik","Bisa jadi serat baju"],["Kardus","Bisa dijual per kilo"],["Minyak jelantah","Bisa jadi biodiesel"],["Kaleng","Jadi kaleng baru"],["Kaca","Jadi botol baru"],["Sisa makanan dan daun","Jadi kompos"],["Baterai, HP, kabel","Setor ke drop point"],["Pakaian dan sepatu","Bisa didonasikan"],["Galon","Isi ulang atau jual"],["Lampu bekas","Limbah berbahaya"]];
+ var stop=RM,tm=0;
+ var K=S.map(function(d,i){var b=document.createElement("button");b.type="button";b.className="fk";b.innerHTML="<small>"+d[0]+"</small>"+d[1];
+  b.onclick=function(){var q=document.getElementById("fq");q.value=d[0];q.dispatchEvent(new Event("input"));var t=document.getElementById("cari");
+   setTimeout(function(){var r=document.getElementById("fres");if(window.__lenis){window.__lenis.resize();window.__lenis.scrollTo(r,{offset:-90})}else r.scrollIntoView({behavior:"smooth"})},300)};
+  fly.appendChild(b);return b});
+ var move=function(dt){
+  if(!stop)tm+=dt/14;
+  var w=fly.clientWidth,h=fly.clientHeight;
+  K.forEach(function(b,i){
+   var p=(tm+i/K.length)%1,a=i*2.4,sc=.3+p*p*1.25,rad=.12+p*.5;
+   b.style.transform="translate("+Math.cos(a)*w*rad+"px,"+Math.sin(a)*h*rad*.85+"px) scale("+sc+") rotate("+Math.sin(a*3)*9+"deg)";
+   var o=Math.min(1,p*6,(1-p)*5);b.style.opacity=o;b.style.pointerEvents=o>.4?"auto":"none";b.style.zIndex=Math.round(p*100);
+  });
+ };
+ function lbl(){jd.textContent=stop?"Putar":"Jeda";jd.setAttribute("aria-pressed",stop)}
+ jd.onclick=function(){stop=!stop;lbl()};lbl();tm=.37;move(0);loop(fly,move);
+}
+
+/* Carousel 3D teknologi */
+var car=document.getElementById("car"),rg=document.getElementById("ringc");
+if(car){
+ var cs=[].slice.call(rg.children),n=cs.length,rot=0,hold=false,px=0,sx=0,geser=false,vel=0;
+ car.addEventListener("click",function(e){if(geser){e.stopPropagation();e.preventDefault();geser=false}},true);
+ car.addEventListener("pointerleave",function(){if(!geser)hold=false});
+ var spin=function(dt){
+  if(!hold){rot+=(RM?0:dt*14)+vel;vel*=.92}
+  var R=Math.min(330,Math.max(210,car.clientWidth*.42));
+  rg.style.transform="translateZ("+(-R)+"px) rotateY("+rot+"deg)";
+  cs.forEach(function(c,i){var a=i*360/n,f=Math.cos((a+rot)*Math.PI/180);
+   c.style.transform="rotateY("+a+"deg) translateZ("+R+"px)";c.style.opacity=.2+.8*Math.pow((f+1)/2,2)});
+ };
+ car.addEventListener("pointerdown",function(e){hold=true;px=sx=e.clientX;vel=0;geser=false;});
+ car.addEventListener("pointermove",function(e){if(!hold)return;if(!geser&&Math.abs(e.clientX-sx)>8){geser=true;try{car.setPointerCapture(e.pointerId)}catch(_){}}var d=(e.clientX-px)*.35;px=e.clientX;rot+=d;vel=d*.5});
+ ["pointerup","pointercancel"].forEach(function(v){car.addEventListener(v,function(){hold=false})});
+ spin(0);loop(car,spin);
+}
+})();
+</script>
+<dialog id="info" aria-labelledby="ih" data-lenis-prevent><div class="in"><button type="button" class="ix" aria-label="Tutup">✕</button><div id="ib"></div></div></dialog>
+<script>
+(function(){
+var D={"Refuse": ["Tolak", "Menolak barang yang tidak benar-benar dibutuhkan, sehingga sampahnya tidak pernah ada. Ini langkah pertama dan paling utama.", ["Bilang \"tanpa sedotan\" saat pesan minum", "Tolak kantong plastik, pakai tas sendiri", "Tolak brosur atau suvenir yang akan langsung dibuang", "Minta tanpa sendok plastik saat pesan antar"], "Kamu merasa tidak enak menolak. Cukup sampaikan sejak awal memesan."], "Reduce": ["Kurangi", "Mengurangi jumlah barang dan kemasan yang dipakai. Makin sedikit yang dibeli, makin sedikit yang dibuang.", ["Buat daftar belanja sebelum pergi", "Beli ukuran besar atau isi ulang daripada saset", "Masak secukupnya agar tidak ada sisa makanan", "Pilih struk dan tagihan digital"], "Membeli banyak karena diskon, lalu tidak terpakai."], "Reuse": ["Pakai ulang", "Memakai barang berkali-kali, untuk fungsi yang sama atau fungsi baru, sebelum menjadi sampah.", ["Bawa botol minum dan kotak makan", "Jadikan toples bekas wadah bumbu", "Perbaiki barang rusak sebelum membeli baru", "Donasikan atau jual pakaian yang masih layak"], "Memakai ulang wadah bekas bahan kimia untuk makanan atau minuman. Jangan lakukan."], "Recycle": ["Daur ulang", "Mengolah bahan bekas menjadi bahan atau produk baru. Dilakukan setelah menolak, mengurangi, dan memakai ulang.", ["Pilah plastik, kertas, kaca, dan logam", "Bilas dan keringkan sebelum disimpan", "Setor ke bank sampah atau pengepul", "Pakai fitur Cek sampah untuk tahu tujuannya"], "Mencampur sampah kotor atau berminyak sehingga yang bersih ikut sulit didaur ulang."], "Rot": ["Komposkan", "Membiarkan sampah organik terurai menjadi kompos yang menyuburkan tanah.", ["Siapkan wadah berlubang udara atau komposter", "Campur sisa sayur dan buah (hijau) dengan daun kering atau serbuk gergaji (cokelat)", "Jaga lembap seperti spons yang diperas, aduk berkala", "Panen saat warnanya gelap dan berbau tanah"], "Memasukkan daging, minyak, atau plastik ke komposter rumahan."]};
+var E={"Pemilah AI & robot": ["Teknologi", "Kamera memotret sampah di ban berjalan, program mengenali jenisnya, lalu lengan robot atau semprotan udara memisahkannya.", ["Sampah diratakan di ban berjalan", "Kamera dan sensor mengenali material", "Robot memindahkan ke jalur yang sesuai", "Hasil pilahan dikirim ke pendaur ulang"], "Mengandalkan mesin lalu tidak memilah di rumah. Sampah yang bersih tetap lebih mudah diolah."], "Daur ulang kimia": ["Teknologi", "Plastik diurai dengan panas atau bahan kimia menjadi bahan dasar, lalu dipakai untuk membuat plastik atau bahan lain.", ["Plastik dikumpulkan dan dibersihkan", "Diurai, misalnya dengan pirolisis (pemanasan tanpa oksigen)", "Hasilnya dimurnikan", "Dipakai lagi sebagai bahan baku"], "Membakar plastik sendiri di rumah. Itu bukan daur ulang dan asapnya berbahaya."], "Aplikasi bank sampah": ["Teknologi", "Aplikasi atau sistem pencatatan yang membantu warga menyetor sampah terpilah dan melihat nilai tabungannya.", ["Cari bank sampah yang memakai aplikasi", "Daftar sebagai nasabah", "Setor sampah terpilah untuk ditimbang", "Pantau catatan setoran dan saldo"], "Memberi data pribadi ke aplikasi yang tidak jelas pengelolanya."], "Daur ulang baterai": ["Teknologi", "Baterai bekas dibongkar di fasilitas khusus untuk mengambil kembali logam berharga dan mengamankan bahan berbahaya.", ["Simpan baterai bekas di tempat kering", "Tutup kutubnya dengan selotip", "Setor ke drop point e-waste", "Fasilitas khusus mengolah logamnya"], "Membongkar, menusuk, atau membakar baterai. Bisa terbakar atau meledak."], "IoT & tempat sampah pintar": ["Teknologi", "Tempat sampah diberi sensor yang mengirim data lewat internet, sehingga petugas tahu mana yang sudah penuh.", ["Sensor mengukur tinggi isi", "Data dikirim ke sistem pengelola", "Petugas menerima pemberitahuan", "Rute pengangkutan disusun lebih hemat"], "Menganggap tempat sampah pintar pasti memilah sendiri. Banyak yang hanya memantau isi."], "Material baru": ["Teknologi", "Bahan pengganti plastik dari sumber hayati, misalnya jamur, rumput laut, atau pati singkong.", ["Pilih kemasan yang bisa dipakai ulang lebih dulu", "Baca label cara membuangnya", "Cari tahu apakah perlu fasilitas kompos khusus"], "Membuang bioplastik sembarangan. Tidak semuanya cepat terurai di alam."], "1. Pilah di rumah": ["Aksi", "Memisahkan sampah sejak dari sumbernya agar yang masih bernilai tidak kotor.", ["Sediakan wadah organik dan anorganik", "Bilas dan keringkan kemasan", "Simpan baterai dan lampu terpisah", "Ajak seisi rumah ikut"], "Mencampur lagi sampah yang sudah dipilah."], "2. Cari bank sampah": ["Aksi", "Bank sampah menerima sampah terpilah, menimbangnya, dan mencatat nilainya sebagai tabungan.", ["Cari lewat bagian Cari tempat setor atau tanya RT", "Tanyakan jenis yang diterima dan jadwalnya", "Bawa sampah yang bersih dan kering", "Daftar sebagai nasabah"], "Datang tanpa bertanya dulu soal jadwal dan jenis yang diterima."], "3. Bawa wadah sendiri": ["Aksi", "Membawa perlengkapan sendiri supaya tidak perlu kemasan sekali pakai.", ["Siapkan tas belanja lipat", "Bawa botol minum isi ulang", "Bawa kotak makan saat jajan", "Taruh perlengkapan di tas atau motor"], "Terus membeli wadah baru padahal yang lama masih bagus."], "4. Servis, jangan buang": ["Aksi", "Memperpanjang umur barang elektronik agar sampah elektronik berkurang.", ["Periksa dulu apa yang rusak", "Bawa ke tempat servis", "Jual atau donasikan jika masih berfungsi", "Setor ke drop point resmi jika sudah mati"], "Menjual atau memberikan HP tanpa menghapus data pribadi."]};for(var k in E)D[k]=E[k];
+var dg=document.getElementById("info"),ib=document.getElementById("ib");
+function tutup(){if(dg.close)dg.close();else{dg.removeAttribute("open");selesai()}}
+function selesai(){document.documentElement.style.overflow="";if(window.__lenis)window.__lenis.start()}
+function buka(n){
+ var d=D[n];ib.innerHTML='<span class="tag">'+d[0]+'</span><h3 id="ih">'+n+'</h3><p>'+d[1]+'</p><h4>Cara melakukannya</h4><ul>'+d[2].map(function(x){return"<li>"+x+"</li>"}).join("")+'</ul><h4>Hindari</h4><p>'+d[3]+'</p>';
+ document.documentElement.style.overflow="hidden";if(window.__lenis)window.__lenis.stop();
+ if(dg.showModal)dg.showModal();else dg.setAttribute("open","");dg.scrollTop=0;
+}
+document.querySelectorAll(".r5 .c,#ringc .c,#aksi .c").forEach(function(c){
+ var n=c.querySelector("h3").textContent.trim();if(!D[n])return;
+ c.tabIndex=0;c.setAttribute("role","button");c.setAttribute("aria-haspopup","dialog");
+ var m=document.createElement("span");m.className="more";m.textContent="Lihat penjelasan →";c.appendChild(m);
+ c.addEventListener("click",function(){buka(n)});
+ c.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();buka(n)}});
+});
+dg.querySelector(".ix").onclick=tutup;
+dg.addEventListener("click",function(e){if(e.target===dg)tutup()});
+dg.addEventListener("close",selesai);
 })();
 </script>
 </body>
